@@ -1,4 +1,4 @@
-Welcome to the snakeGameJS wiki!
+**### Welcome to the snakeGameJS wiki!**  
 The purpose of **private repositories** is to save your code without having it in the open. Such as programs that are proprietary for you at the moment and that you don't want to share. Effectively it's just a place to back-up your private code in a remote repository. Many developers want to use private repos to apply for a job, work on a side project, or try something out in private before releasing it publicly.
 
 **Public repositories** are accessible to everyone on the internet while Private repositories are only accessible to you and people you explicitly share access with. For user-owned repositories, you can give other people collaborator access so that they can collaborate on your project.
